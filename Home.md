@@ -1,1 +1,3 @@
-Welcome to the mozi_runtime wiki!
+# MOZI Wiki
+
+墨子机器人使用指南
